@@ -1,0 +1,33 @@
+0 verbose cli C:\Users\egois\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm\package\bin\npm-cli.js
+1 info using npm@10.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm\package\npmrc
+4 silly config load:file:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\.npmrc
+5 silly config load:file:C:\Users\egois\.npmrc
+6 silly config load:file:C:\Users\egois\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\etc\npmrc
+7 verbose title npm outdated
+8 verbose argv "outdated" "--cache" ".\\work\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm-cache\_logs\2026-06-12T08_10_36_119Z-
+10 verbose logfile C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm-cache\_logs\2026-06-12T08_10_36_119Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET 200 https://registry.npmjs.org/eslint 200ms (cache revalidated)
+14 http fetch GET 200 https://registry.npmjs.org/autoprefixer 234ms (cache revalidated)
+15 http fetch GET 200 https://registry.npmjs.org/firebase 268ms (cache revalidated)
+16 http fetch GET 200 https://registry.npmjs.org/next 376ms (cache revalidated)
+17 http fetch GET 200 https://registry.npmjs.org/postcss 645ms (cache revalidated)
+18 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 674ms (cache revalidated)
+19 http fetch GET 200 https://registry.npmjs.org/typescript 705ms (cache revalidated)
+20 http fetch GET 200 https://registry.npmjs.org/tailwindcss 768ms (cache revalidated)
+21 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 821ms (cache miss)
+22 http fetch GET 200 https://registry.npmjs.org/@types%2freact 856ms (cache miss)
+23 http fetch GET 200 https://registry.npmjs.org/lucide-react 875ms (cache miss)
+24 http fetch GET 200 https://registry.npmjs.org/react-dom 999ms (cache miss)
+25 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 1051ms (cache miss)
+26 http fetch GET 200 https://registry.npmjs.org/react 1361ms (cache miss)
+27 verbose cwd C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router
+28 verbose os Windows_NT 10.0.26200
+29 verbose node v24.14.0
+30 verbose npm  v10.9.0
+31 verbose exit 1
+32 verbose code 1

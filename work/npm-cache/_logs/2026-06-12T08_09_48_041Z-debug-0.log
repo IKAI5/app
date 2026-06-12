@@ -1,0 +1,19 @@
+0 verbose cli C:\Users\egois\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm\package\bin\npm-cli.js
+1 info using npm@10.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm\package\npmrc
+4 silly config load:file:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\.npmrc
+5 silly config load:file:C:\Users\egois\.npmrc
+6 silly config load:file:C:\Users\egois\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\etc\npmrc
+7 verbose title npm view next version
+8 verbose argv "view" "next" "version" "--cache" ".\\work\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm-cache\_logs\2026-06-12T08_09_48_041Z-
+10 verbose logfile C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router\work\npm-cache\_logs\2026-06-12T08_09_48_041Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/next 207ms (cache revalidated)
+13 verbose cwd C:\Users\egois\Documents\Codex\2026-06-12\to-do-next-js-app-router
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v24.14.0
+16 verbose npm  v10.9.0
+17 verbose exit 0
+18 info ok
